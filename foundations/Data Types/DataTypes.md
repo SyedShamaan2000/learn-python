@@ -7,8 +7,18 @@
 Integer(int) - examples: 10, -5, 0, 1000
 Floating(float) - examples: 3.14, -0.5, 1.23e - 5, 2.0
 String(str) - "Syed", "Python", "learn"
-Booleans(bool) - two values - True or False 
+Booleans(bool) - two values - True or False
+List(list) - ordered, changeable, allows duplicate values - ["apple", "banana", "cherry"]
+Tuple(tuple) - ordered, unchangeable, allows duplicate values - ("apple", "banana", "cherry")
+Set(set) - unordered, unchangeable*, no duplicate values - {"apple", "banana", "cherry"}
+Dictionary(dict) - unordered, changeable, no duplicate values - {"name": "Syed", "age": 25}
 ``` 
+
+### Related Topics
+- [Lists](./../Lists/lists.md)
+- [Tuple](./../Tuple/tuple.md)
+- [Set](./../Set/set.md)
+- [Dictionary](./../Dictionary/dictionary.md)
 
 ### How to check Type of a variable - type()
 
